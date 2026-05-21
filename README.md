@@ -1,0 +1,1 @@
+# Here are all the different R-scripts we used for the statistical analysis of our Master's thesis data. Disclaimer: we had no prior experience of R-scripting when we made these... So we used the help of Copilot AI in learning the language. Poorly. But it worked nontheless. 
